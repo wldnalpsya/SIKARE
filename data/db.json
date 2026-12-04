@@ -1,0 +1,1514 @@
+{
+  "relawan": [
+    {
+      "id": "REL-001",
+      "nama": "Ahmad Rizky Pratama",
+      "wilayah": "Bandar Lampung",
+      "keahlian": "Evakuasi & Tanggap Bencana",
+      "telepon": "0812-7201-4410",
+      "catatan": "Aktif di komunitas relawan kemanusiaan Rajabasa sejak 2024.",
+      "createdAt": "2026-11-20T08:30:00.000Z"
+    },
+    {
+      "id": "REL-002",
+      "nama": "Siti Nurhaliza Putri",
+      "wilayah": "Kota Metro",
+      "keahlian": "Edukasi Anak & Literasi",
+      "telepon": "0852-6902-1182",
+      "catatan": "Penggerak taman baca keliling dan pengajaran desa binaan.",
+      "createdAt": "2026-11-21T09:15:00.000Z"
+    },
+    {
+      "id": "REL-003",
+      "nama": "Bagus Saputra Wijaya",
+      "wilayah": "Lampung Selatan",
+      "keahlian": "Logistik & Distribusi Pangan",
+      "telepon": "0813-7910-5504",
+      "catatan": "Memiliki kendaraan operasional untuk distribusi bantuan Kalianda.",
+      "createdAt": "2026-11-22T10:00:00.000Z"
+    },
+    {
+      "id": "REL-004",
+      "nama": "Dina Ayu Lestari",
+      "wilayah": "Pringsewu",
+      "keahlian": "Pertolongan Pertama & Kesehatan",
+      "telepon": "0821-8114-9032",
+      "catatan": "Mahasiswa keperawatan tingkat akhir, berpengalaman posko sehat.",
+      "createdAt": "2026-11-23T14:20:00.000Z"
+    },
+    {
+      "id": "REL-005",
+      "nama": "M. Fajar Ramadhan",
+      "wilayah": "Pesawaran",
+      "keahlian": "Dokumentasi & Publikasi Sosial",
+      "telepon": "0896-3302-7741",
+      "catatan": "Relawan baru, berminat membantu peliputan dan media sosial.",
+      "createdAt": "2026-11-24T11:10:00.000Z"
+    },
+    {
+      "id": "REL-006",
+      "nama": "Rina Oktaviani",
+      "wilayah": "Lampung Tengah",
+      "keahlian": "Pendampingan Lansia & Psikososial",
+      "telepon": "0853-8011-2290",
+      "catatan": "Koordinator kelompok pemuda peduli lingkungan Gunung Sugih.",
+      "createdAt": "2026-11-25T16:40:00.000Z"
+    },
+    {
+      "id": "REL-007",
+      "nama": "Hendra Gunawan",
+      "wilayah": "Tanggamus",
+      "keahlian": "Dapur Umum & Sanitasi",
+      "telepon": "0812-9045-3112",
+      "catatan": "Berpengalaman mengelola dapur umum kegiatan bakti sosial.",
+      "createdAt": "2026-11-26T07:50:00.000Z"
+    },
+    {
+      "id": "REL-008",
+      "nama": "Nadia Kusuma Wardani",
+      "wilayah": "Bandar Lampung",
+      "keahlian": "Administrasi Posko & Pendataan",
+      "telepon": "0878-9941-6620",
+      "catatan": "Mahasiswi Sistem Informasi, terbiasa mengelola pendataan lapangan.",
+      "createdAt": "2026-11-27T13:05:00.000Z"
+    }
+  ],
+  "evaluasi": [
+    {
+      "id": "EV-001",
+      "relawanId": "REL-001",
+      "kegiatan": "Bakti Sosial & Mitigasi Banjir Pesisir Teluk Betung",
+      "inputs": {
+        "kompetensi": 88,
+        "pengalaman": 16,
+        "waktu": 32,
+        "komitmen": 92
+      },
+      "catatanKoordinator": "Siap ditugaskan sebagai koordinator tim lapangan.",
+      "createdAt": "2026-11-28T09:00:00.000Z",
+      "relawanNama": "Ahmad Rizky Pratama",
+      "relawanWilayah": "Bandar Lampung",
+      "result": {
+        "inputs": {
+          "kompetensi": 88,
+          "pengalaman": 16,
+          "waktu": 32,
+          "komitmen": 92
+        },
+        "fuzzification": {
+          "kompetensi": {
+            "value": 88,
+            "label": "Kompetensi",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 1,
+                "rawMu": 1
+              }
+            }
+          },
+          "pengalaman": {
+            "value": 16,
+            "label": "Pengalaman",
+            "unit": "bulan",
+            "sets": {
+              "kurang": {
+                "key": "kurang",
+                "label": "Kurang",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "cukup": {
+                "key": "cukup",
+                "label": "Cukup",
+                "mu": 0.3333,
+                "rawMu": 0.3333333333333333
+              },
+              "baik": {
+                "key": "baik",
+                "label": "Baik",
+                "mu": 0.5,
+                "rawMu": 0.5
+              }
+            }
+          },
+          "waktu": {
+            "value": 32,
+            "label": "Ketersediaan Waktu",
+            "unit": "jam/minggu",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 1,
+                "rawMu": 1
+              }
+            }
+          },
+          "komitmen": {
+            "value": 92,
+            "label": "Komitmen",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 1,
+                "rawMu": 1
+              }
+            }
+          }
+        },
+        "firedRules": [
+          {
+            "id": "R72",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Cukup AND Ketersediaan Waktu Tinggi AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Cukup",
+              "waktu": "Tinggi",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 1,
+              "pengalaman": 0.3333,
+              "waktu": 1,
+              "komitmen": 1
+            },
+            "alpha": 0.3333,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 30
+          },
+          {
+            "id": "R81",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Baik AND Ketersediaan Waktu Tinggi AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Baik",
+              "waktu": "Tinggi",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 1,
+              "pengalaman": 0.5,
+              "waktu": 1,
+              "komitmen": 1
+            },
+            "alpha": 0.5,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 45
+          }
+        ],
+        "totalRulesChecked": 81,
+        "sumAlpha": 0.8333,
+        "sumAlphaZ": 75,
+        "crispScore": 90,
+        "category": "Siap",
+        "recommendation": {
+          "headline": "Direkomendasikan Langsung untuk Tugas Inti Lapangan",
+          "detail": "Relawan memiliki profil kesiapan tinggi dan seimbang di seluruh kriteria. Dapat ditempatkan sebagai koordinator lapangan, tim respons cepat, atau pendamping utama program sosial di Lampung."
+        }
+      }
+    },
+    {
+      "id": "EV-002",
+      "relawanId": "REL-004",
+      "kegiatan": "Layanan Kesehatan Gratis Desa Binaan Pringsewu",
+      "inputs": {
+        "kompetensi": 75,
+        "pengalaman": 18,
+        "waktu": 26,
+        "komitmen": 80
+      },
+      "catatanKoordinator": "Memenuhi kualifikasi tim kesehatan utama.",
+      "createdAt": "2026-11-29T10:30:00.000Z",
+      "relawanNama": "Dina Ayu Lestari",
+      "relawanWilayah": "Pringsewu",
+      "result": {
+        "inputs": {
+          "kompetensi": 75,
+          "pengalaman": 18,
+          "waktu": 26,
+          "komitmen": 80
+        },
+        "fuzzification": {
+          "kompetensi": {
+            "value": 75,
+            "label": "Kompetensi",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.2,
+                "rawMu": 0.2
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0.75,
+                "rawMu": 0.75
+              }
+            }
+          },
+          "pengalaman": {
+            "value": 18,
+            "label": "Pengalaman",
+            "unit": "bulan",
+            "sets": {
+              "kurang": {
+                "key": "kurang",
+                "label": "Kurang",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "cukup": {
+                "key": "cukup",
+                "label": "Cukup",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "baik": {
+                "key": "baik",
+                "label": "Baik",
+                "mu": 1,
+                "rawMu": 1
+              }
+            }
+          },
+          "waktu": {
+            "value": 26,
+            "label": "Ketersediaan Waktu",
+            "unit": "jam/minggu",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.4,
+                "rawMu": 0.4
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0.25,
+                "rawMu": 0.25
+              }
+            }
+          },
+          "komitmen": {
+            "value": 80,
+            "label": "Komitmen",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.2,
+                "rawMu": 0.2
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0.75,
+                "rawMu": 0.75
+              }
+            }
+          }
+        },
+        "firedRules": [
+          {
+            "id": "R50",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Baik AND Ketersediaan Waktu Sedang AND Komitmen Sedang THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Baik",
+              "waktu": "Sedang",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.2,
+              "pengalaman": 1,
+              "waktu": 0.4,
+              "komitmen": 0.2
+            },
+            "alpha": 0.2,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 12
+          },
+          {
+            "id": "R51",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Baik AND Ketersediaan Waktu Sedang AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Baik",
+              "waktu": "Sedang",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.2,
+              "pengalaman": 1,
+              "waktu": 0.4,
+              "komitmen": 0.75
+            },
+            "alpha": 0.2,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 18
+          },
+          {
+            "id": "R53",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Baik AND Ketersediaan Waktu Tinggi AND Komitmen Sedang THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Baik",
+              "waktu": "Tinggi",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.2,
+              "pengalaman": 1,
+              "waktu": 0.25,
+              "komitmen": 0.2
+            },
+            "alpha": 0.2,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 18
+          },
+          {
+            "id": "R54",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Baik AND Ketersediaan Waktu Tinggi AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Baik",
+              "waktu": "Tinggi",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.2,
+              "pengalaman": 1,
+              "waktu": 0.25,
+              "komitmen": 0.75
+            },
+            "alpha": 0.2,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 18
+          },
+          {
+            "id": "R77",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Baik AND Ketersediaan Waktu Sedang AND Komitmen Sedang THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Baik",
+              "waktu": "Sedang",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.75,
+              "pengalaman": 1,
+              "waktu": 0.4,
+              "komitmen": 0.2
+            },
+            "alpha": 0.2,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 18
+          },
+          {
+            "id": "R78",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Baik AND Ketersediaan Waktu Sedang AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Baik",
+              "waktu": "Sedang",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.75,
+              "pengalaman": 1,
+              "waktu": 0.4,
+              "komitmen": 0.75
+            },
+            "alpha": 0.4,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 36
+          },
+          {
+            "id": "R80",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Baik AND Ketersediaan Waktu Tinggi AND Komitmen Sedang THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Baik",
+              "waktu": "Tinggi",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.75,
+              "pengalaman": 1,
+              "waktu": 0.25,
+              "komitmen": 0.2
+            },
+            "alpha": 0.2,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 18
+          },
+          {
+            "id": "R81",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Baik AND Ketersediaan Waktu Tinggi AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Baik",
+              "waktu": "Tinggi",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.75,
+              "pengalaman": 1,
+              "waktu": 0.25,
+              "komitmen": 0.75
+            },
+            "alpha": 0.25,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 22.5
+          }
+        ],
+        "totalRulesChecked": 81,
+        "sumAlpha": 1.85,
+        "sumAlphaZ": 160.5,
+        "crispScore": 86.76,
+        "category": "Siap",
+        "recommendation": {
+          "headline": "Direkomendasikan Langsung untuk Tugas Inti Lapangan",
+          "detail": "Relawan memiliki profil kesiapan tinggi dan seimbang di seluruh kriteria. Dapat ditempatkan sebagai koordinator lapangan, tim respons cepat, atau pendamping utama program sosial di Lampung."
+        }
+      }
+    },
+    {
+      "id": "EV-003",
+      "relawanId": "REL-002",
+      "kegiatan": "Kelas Inspirasi Anak Pesisir Lampung Selatan",
+      "inputs": {
+        "kompetensi": 70,
+        "pengalaman": 12,
+        "waktu": 26,
+        "komitmen": 75
+      },
+      "catatanKoordinator": "Mendekati siap; cocok menjadi pendamping kelas literasi.",
+      "createdAt": "2026-11-30T14:15:00.000Z",
+      "relawanNama": "Siti Nurhaliza Putri",
+      "relawanWilayah": "Kota Metro",
+      "result": {
+        "inputs": {
+          "kompetensi": 70,
+          "pengalaman": 12,
+          "waktu": 26,
+          "komitmen": 75
+        },
+        "fuzzification": {
+          "kompetensi": {
+            "value": 70,
+            "label": "Kompetensi",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.4,
+                "rawMu": 0.4
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0.5,
+                "rawMu": 0.5
+              }
+            }
+          },
+          "pengalaman": {
+            "value": 12,
+            "label": "Pengalaman",
+            "unit": "bulan",
+            "sets": {
+              "kurang": {
+                "key": "kurang",
+                "label": "Kurang",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "cukup": {
+                "key": "cukup",
+                "label": "Cukup",
+                "mu": 1,
+                "rawMu": 1
+              },
+              "baik": {
+                "key": "baik",
+                "label": "Baik",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          },
+          "waktu": {
+            "value": 26,
+            "label": "Ketersediaan Waktu",
+            "unit": "jam/minggu",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.4,
+                "rawMu": 0.4
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0.25,
+                "rawMu": 0.25
+              }
+            }
+          },
+          "komitmen": {
+            "value": 75,
+            "label": "Komitmen",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.4,
+                "rawMu": 0.4
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0.5,
+                "rawMu": 0.5
+              }
+            }
+          }
+        },
+        "firedRules": [
+          {
+            "id": "R41",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Cukup AND Ketersediaan Waktu Sedang AND Komitmen Sedang THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Cukup",
+              "waktu": "Sedang",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 0.4,
+              "komitmen": 0.4
+            },
+            "alpha": 0.4,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 24
+          },
+          {
+            "id": "R42",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Cukup AND Ketersediaan Waktu Sedang AND Komitmen Tinggi THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Cukup",
+              "waktu": "Sedang",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 0.4,
+              "komitmen": 0.5
+            },
+            "alpha": 0.4,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 24
+          },
+          {
+            "id": "R44",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Cukup AND Ketersediaan Waktu Tinggi AND Komitmen Sedang THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Cukup",
+              "waktu": "Tinggi",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 0.25,
+              "komitmen": 0.4
+            },
+            "alpha": 0.25,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 15
+          },
+          {
+            "id": "R45",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Cukup AND Ketersediaan Waktu Tinggi AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Cukup",
+              "waktu": "Tinggi",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 0.25,
+              "komitmen": 0.5
+            },
+            "alpha": 0.25,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 22.5
+          },
+          {
+            "id": "R68",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Cukup AND Ketersediaan Waktu Sedang AND Komitmen Sedang THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Cukup",
+              "waktu": "Sedang",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 0.4,
+              "komitmen": 0.4
+            },
+            "alpha": 0.4,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 24
+          },
+          {
+            "id": "R69",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Cukup AND Ketersediaan Waktu Sedang AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Cukup",
+              "waktu": "Sedang",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 0.4,
+              "komitmen": 0.5
+            },
+            "alpha": 0.4,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 36
+          },
+          {
+            "id": "R71",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Cukup AND Ketersediaan Waktu Tinggi AND Komitmen Sedang THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Cukup",
+              "waktu": "Tinggi",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 0.25,
+              "komitmen": 0.4
+            },
+            "alpha": 0.25,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 22.5
+          },
+          {
+            "id": "R72",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Cukup AND Ketersediaan Waktu Tinggi AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Cukup",
+              "waktu": "Tinggi",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 0.25,
+              "komitmen": 0.5
+            },
+            "alpha": 0.25,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 22.5
+          }
+        ],
+        "totalRulesChecked": 81,
+        "sumAlpha": 2.6,
+        "sumAlphaZ": 190.5,
+        "crispScore": 73.27,
+        "category": "Cukup Siap",
+        "recommendation": {
+          "headline": "Direkomendasikan sebagai Tim Pendukung / Tugas Terbimbing",
+          "detail": "Relawan cukup siap berpartisipasi dalam kegiatan sosial dengan peran logistik, administrasi posko, atau pendampingan bersama relawan senior. Disarankan pendampingan singkat sebelum turun ke tugas berisiko tinggi."
+        }
+      }
+    },
+    {
+      "id": "EV-004",
+      "relawanId": "REL-008",
+      "kegiatan": "Posko Bantuan Logistik Lampung Tengah",
+      "inputs": {
+        "kompetensi": 70,
+        "pengalaman": 12,
+        "waktu": 20,
+        "komitmen": 75
+      },
+      "catatanKoordinator": "Tepat ditempatkan di bagian administrasi dan pendataan posko.",
+      "createdAt": "2026-12-01T11:45:00.000Z",
+      "relawanNama": "Nadia Kusuma Wardani",
+      "relawanWilayah": "Bandar Lampung",
+      "result": {
+        "inputs": {
+          "kompetensi": 70,
+          "pengalaman": 12,
+          "waktu": 20,
+          "komitmen": 75
+        },
+        "fuzzification": {
+          "kompetensi": {
+            "value": 70,
+            "label": "Kompetensi",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.4,
+                "rawMu": 0.4
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0.5,
+                "rawMu": 0.5
+              }
+            }
+          },
+          "pengalaman": {
+            "value": 12,
+            "label": "Pengalaman",
+            "unit": "bulan",
+            "sets": {
+              "kurang": {
+                "key": "kurang",
+                "label": "Kurang",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "cukup": {
+                "key": "cukup",
+                "label": "Cukup",
+                "mu": 1,
+                "rawMu": 1
+              },
+              "baik": {
+                "key": "baik",
+                "label": "Baik",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          },
+          "waktu": {
+            "value": 20,
+            "label": "Ketersediaan Waktu",
+            "unit": "jam/minggu",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 1,
+                "rawMu": 1
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          },
+          "komitmen": {
+            "value": 75,
+            "label": "Komitmen",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.4,
+                "rawMu": 0.4
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0.5,
+                "rawMu": 0.5
+              }
+            }
+          }
+        },
+        "firedRules": [
+          {
+            "id": "R41",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Cukup AND Ketersediaan Waktu Sedang AND Komitmen Sedang THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Cukup",
+              "waktu": "Sedang",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 1,
+              "komitmen": 0.4
+            },
+            "alpha": 0.4,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 24
+          },
+          {
+            "id": "R42",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Cukup AND Ketersediaan Waktu Sedang AND Komitmen Tinggi THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Cukup",
+              "waktu": "Sedang",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 1,
+              "komitmen": 0.5
+            },
+            "alpha": 0.4,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 24
+          },
+          {
+            "id": "R68",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Cukup AND Ketersediaan Waktu Sedang AND Komitmen Sedang THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Cukup",
+              "waktu": "Sedang",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 1,
+              "komitmen": 0.4
+            },
+            "alpha": 0.4,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 24
+          },
+          {
+            "id": "R69",
+            "ruleText": "IF Kompetensi Tinggi AND Pengalaman Cukup AND Ketersediaan Waktu Sedang AND Komitmen Tinggi THEN Kesiapan = Siap (z = 90)",
+            "conditions": {
+              "kompetensi": "Tinggi",
+              "pengalaman": "Cukup",
+              "waktu": "Sedang",
+              "komitmen": "Tinggi"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 1,
+              "komitmen": 0.5
+            },
+            "alpha": 0.5,
+            "z": 90,
+            "outputCategory": "Siap",
+            "alphaZ": 45
+          }
+        ],
+        "totalRulesChecked": 81,
+        "sumAlpha": 1.7,
+        "sumAlphaZ": 117,
+        "crispScore": 68.82,
+        "category": "Cukup Siap",
+        "recommendation": {
+          "headline": "Direkomendasikan sebagai Tim Pendukung / Tugas Terbimbing",
+          "detail": "Relawan cukup siap berpartisipasi dalam kegiatan sosial dengan peran logistik, administrasi posko, atau pendampingan bersama relawan senior. Disarankan pendampingan singkat sebelum turun ke tugas berisiko tinggi."
+        }
+      }
+    },
+    {
+      "id": "EV-005",
+      "relawanId": "REL-005",
+      "kegiatan": "Kampanye Kebersihan Pantai Mutun Pesawaran",
+      "inputs": {
+        "kompetensi": 40,
+        "pengalaman": 4,
+        "waktu": 12,
+        "komitmen": 45
+      },
+      "catatanKoordinator": "Perlu pembekalan dasar kerelawanan terlebih dahulu.",
+      "createdAt": "2026-12-02T15:20:00.000Z",
+      "relawanNama": "M. Fajar Ramadhan",
+      "relawanWilayah": "Pesawaran",
+      "result": {
+        "inputs": {
+          "kompetensi": 40,
+          "pengalaman": 4,
+          "waktu": 12,
+          "komitmen": 45
+        },
+        "fuzzification": {
+          "kompetensi": {
+            "value": 40,
+            "label": "Kompetensi",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0.5,
+                "rawMu": 0.5
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.4,
+                "rawMu": 0.4
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          },
+          "pengalaman": {
+            "value": 4,
+            "label": "Pengalaman",
+            "unit": "bulan",
+            "sets": {
+              "kurang": {
+                "key": "kurang",
+                "label": "Kurang",
+                "mu": 1,
+                "rawMu": 1
+              },
+              "cukup": {
+                "key": "cukup",
+                "label": "Cukup",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "baik": {
+                "key": "baik",
+                "label": "Baik",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          },
+          "waktu": {
+            "value": 12,
+            "label": "Ketersediaan Waktu",
+            "unit": "jam/minggu",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0.5,
+                "rawMu": 0.5
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.2,
+                "rawMu": 0.2
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          },
+          "komitmen": {
+            "value": 45,
+            "label": "Komitmen",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0.5,
+                "rawMu": 0.5
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 0.4,
+                "rawMu": 0.4
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          }
+        },
+        "firedRules": [
+          {
+            "id": "R1",
+            "ruleText": "IF Kompetensi Rendah AND Pengalaman Kurang AND Ketersediaan Waktu Rendah AND Komitmen Rendah THEN Kesiapan = Belum Siap (z = 30)",
+            "conditions": {
+              "kompetensi": "Rendah",
+              "pengalaman": "Kurang",
+              "waktu": "Rendah",
+              "komitmen": "Rendah"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 0.5,
+              "komitmen": 0.5
+            },
+            "alpha": 0.5,
+            "z": 30,
+            "outputCategory": "Belum Siap",
+            "alphaZ": 15
+          },
+          {
+            "id": "R2",
+            "ruleText": "IF Kompetensi Rendah AND Pengalaman Kurang AND Ketersediaan Waktu Rendah AND Komitmen Sedang THEN Kesiapan = Belum Siap (z = 30)",
+            "conditions": {
+              "kompetensi": "Rendah",
+              "pengalaman": "Kurang",
+              "waktu": "Rendah",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 0.5,
+              "komitmen": 0.4
+            },
+            "alpha": 0.4,
+            "z": 30,
+            "outputCategory": "Belum Siap",
+            "alphaZ": 12
+          },
+          {
+            "id": "R4",
+            "ruleText": "IF Kompetensi Rendah AND Pengalaman Kurang AND Ketersediaan Waktu Sedang AND Komitmen Rendah THEN Kesiapan = Belum Siap (z = 30)",
+            "conditions": {
+              "kompetensi": "Rendah",
+              "pengalaman": "Kurang",
+              "waktu": "Sedang",
+              "komitmen": "Rendah"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 0.2,
+              "komitmen": 0.5
+            },
+            "alpha": 0.2,
+            "z": 30,
+            "outputCategory": "Belum Siap",
+            "alphaZ": 6
+          },
+          {
+            "id": "R5",
+            "ruleText": "IF Kompetensi Rendah AND Pengalaman Kurang AND Ketersediaan Waktu Sedang AND Komitmen Sedang THEN Kesiapan = Belum Siap (z = 30)",
+            "conditions": {
+              "kompetensi": "Rendah",
+              "pengalaman": "Kurang",
+              "waktu": "Sedang",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.5,
+              "pengalaman": 1,
+              "waktu": 0.2,
+              "komitmen": 0.4
+            },
+            "alpha": 0.2,
+            "z": 30,
+            "outputCategory": "Belum Siap",
+            "alphaZ": 6
+          },
+          {
+            "id": "R28",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Kurang AND Ketersediaan Waktu Rendah AND Komitmen Rendah THEN Kesiapan = Belum Siap (z = 30)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Kurang",
+              "waktu": "Rendah",
+              "komitmen": "Rendah"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 0.5,
+              "komitmen": 0.5
+            },
+            "alpha": 0.4,
+            "z": 30,
+            "outputCategory": "Belum Siap",
+            "alphaZ": 12
+          },
+          {
+            "id": "R29",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Kurang AND Ketersediaan Waktu Rendah AND Komitmen Sedang THEN Kesiapan = Belum Siap (z = 30)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Kurang",
+              "waktu": "Rendah",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 0.5,
+              "komitmen": 0.4
+            },
+            "alpha": 0.4,
+            "z": 30,
+            "outputCategory": "Belum Siap",
+            "alphaZ": 12
+          },
+          {
+            "id": "R31",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Kurang AND Ketersediaan Waktu Sedang AND Komitmen Rendah THEN Kesiapan = Belum Siap (z = 30)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Kurang",
+              "waktu": "Sedang",
+              "komitmen": "Rendah"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 0.2,
+              "komitmen": 0.5
+            },
+            "alpha": 0.2,
+            "z": 30,
+            "outputCategory": "Belum Siap",
+            "alphaZ": 6
+          },
+          {
+            "id": "R32",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Kurang AND Ketersediaan Waktu Sedang AND Komitmen Sedang THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Kurang",
+              "waktu": "Sedang",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 0.4,
+              "pengalaman": 1,
+              "waktu": 0.2,
+              "komitmen": 0.4
+            },
+            "alpha": 0.2,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 12
+          }
+        ],
+        "totalRulesChecked": 81,
+        "sumAlpha": 2.5,
+        "sumAlphaZ": 81,
+        "crispScore": 32.4,
+        "category": "Belum Siap",
+        "recommendation": {
+          "headline": "Belum Direkomendasikan untuk Penugasan Lapangan",
+          "detail": "Relawan sebaiknya mengikuti sesi orientasi, pelatihan dasar kerelawanan, atau dikelompokkan dalam program persiapan internal terlebih dahulu. Prioritaskan pembekalan pada kompetensi teknis/lapangan, pengalaman kegiatan sosial, ketersediaan waktu, komitmen penugasan."
+        }
+      }
+    },
+    {
+      "id": "EV-006",
+      "relawanId": "REL-003",
+      "kegiatan": "Distribusi Sembako Wilayah Kalianda",
+      "inputs": {
+        "kompetensi": 55,
+        "pengalaman": 12,
+        "waktu": 20,
+        "komitmen": 60
+      },
+      "catatanKoordinator": "Siap membantu sebagai tim pendukung distribusi logistik.",
+      "createdAt": "2026-12-03T08:40:00.000Z",
+      "relawanNama": "Bagus Saputra Wijaya",
+      "relawanWilayah": "Lampung Selatan",
+      "result": {
+        "inputs": {
+          "kompetensi": 55,
+          "pengalaman": 12,
+          "waktu": 20,
+          "komitmen": 60
+        },
+        "fuzzification": {
+          "kompetensi": {
+            "value": 55,
+            "label": "Kompetensi",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 1,
+                "rawMu": 1
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          },
+          "pengalaman": {
+            "value": 12,
+            "label": "Pengalaman",
+            "unit": "bulan",
+            "sets": {
+              "kurang": {
+                "key": "kurang",
+                "label": "Kurang",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "cukup": {
+                "key": "cukup",
+                "label": "Cukup",
+                "mu": 1,
+                "rawMu": 1
+              },
+              "baik": {
+                "key": "baik",
+                "label": "Baik",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          },
+          "waktu": {
+            "value": 20,
+            "label": "Ketersediaan Waktu",
+            "unit": "jam/minggu",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 1,
+                "rawMu": 1
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          },
+          "komitmen": {
+            "value": 60,
+            "label": "Komitmen",
+            "unit": "poin",
+            "sets": {
+              "rendah": {
+                "key": "rendah",
+                "label": "Rendah",
+                "mu": 0,
+                "rawMu": 0
+              },
+              "sedang": {
+                "key": "sedang",
+                "label": "Sedang",
+                "mu": 1,
+                "rawMu": 1
+              },
+              "tinggi": {
+                "key": "tinggi",
+                "label": "Tinggi",
+                "mu": 0,
+                "rawMu": 0
+              }
+            }
+          }
+        },
+        "firedRules": [
+          {
+            "id": "R41",
+            "ruleText": "IF Kompetensi Sedang AND Pengalaman Cukup AND Ketersediaan Waktu Sedang AND Komitmen Sedang THEN Kesiapan = Cukup Siap (z = 60)",
+            "conditions": {
+              "kompetensi": "Sedang",
+              "pengalaman": "Cukup",
+              "waktu": "Sedang",
+              "komitmen": "Sedang"
+            },
+            "muValues": {
+              "kompetensi": 1,
+              "pengalaman": 1,
+              "waktu": 1,
+              "komitmen": 1
+            },
+            "alpha": 1,
+            "z": 60,
+            "outputCategory": "Cukup Siap",
+            "alphaZ": 60
+          }
+        ],
+        "totalRulesChecked": 81,
+        "sumAlpha": 1,
+        "sumAlphaZ": 60,
+        "crispScore": 60,
+        "category": "Cukup Siap",
+        "recommendation": {
+          "headline": "Direkomendasikan sebagai Tim Pendukung / Tugas Terbimbing",
+          "detail": "Relawan cukup siap berpartisipasi dalam kegiatan sosial dengan peran logistik, administrasi posko, atau pendampingan bersama relawan senior. Disarankan pendampingan singkat sebelum turun ke tugas berisiko tinggi."
+        }
+      }
+    }
+  ]
+}

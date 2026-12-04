@@ -1,0 +1,18 @@
+{
+  "name": "sikare-fuzzy-sugeno",
+  "version": "1.0.0",
+  "description": "SIKARE (Sistem Informasi Kesiapan dan Analisis Relawan) - Evaluasi Kesiapan Relawan Kegiatan Sosial Menggunakan Metode Fuzzy Sugeno",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/sugeno.test.js"
+  },
+  "keywords": [
+    "fuzzy-sugeno",
+    "sistem-pakar",
+    "relawan",
+    "lampung",
+    "sikare"
+  ],
+  "license": "MIT"
+}
